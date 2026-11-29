@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# JYN_OS / Solar (Apex Citadel Edition) — kompatybilny launcher CLI
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$DIR/JYN_OS/main.py" "$@"
